@@ -9,9 +9,22 @@ It uses Power BI to visualize and analyze key indicators, helping uncover action
 
 
 ## Dashboard Preview  
-> *(Static preview – click the link above for the live interactive version)*
+> *(Static preview – click the link above for the live interactive version)*  
 
-![Dashboard Screenshot](screenshot.png)  
+### Global Financial Inclusion Overview  
+![Global Financial Inclusion](screenshot.png)  
+
+### Gender Disparity Deep Dive  
+![Gender Disparity Deep Dive](screenshot1.png)  
+
+### Mobile Money Access  
+![Mobile Money Access](screenshot2.png)  
+
+### Barriers to Financial Access  
+![Barriers to Financial Access](screenshot3.png)  
+
+### Key Insights  
+![Key Insights](screenshot4.png)  
 
 ## Key Insights
 - **Access Barriers**: Many low-income countries still report *distance* as a major barrier to opening an account.  
